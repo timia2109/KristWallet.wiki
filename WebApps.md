@@ -1,10 +1,9 @@
 # WebApps
-# -> UPCOMMING IN VERSION 1.1 <-
 A WebApp is a normal website into the app. But it has more options as the Browser.
 It has the KristAndroid API which explaned on this page.
 
 ## The KristAndroid JS API
-v 1.1 JS functions:
+v1.2.1 JS functions:
  - **KristAndroid.sendKrist(String address | JSONString data)** : *void*
  - **KristAndroid.getAddresses()** : *JSONString*
  - **KristAndroid.getVersion()** : *number* 
