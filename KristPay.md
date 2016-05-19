@@ -13,6 +13,7 @@ Example:
 
 ```
 kst;k840a8mqze;1;0;Cool metadata :D
+```
 
 Syntax:
 |Arg Number|Description|Possible Values|
